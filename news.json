@@ -4,7 +4,9 @@
       "id": "news.screens",
       "date": "Dec 26",
       "title": "Fresh new screens",
-      "body": "A new knocked-out banner, a new cat screen, and News and Inbox are here."
+      "body": "A new knocked-out banner, a new cat screen, and News and Inbox are here.",
+      "full": "We gave PawRift a fresh look! See who knocked you out, watch your teammates while you wait, check out the new cat screen, and read your News and Inbox.",
+      "image": "screens.png"
     },
     {
       "id": "news.welcome",
