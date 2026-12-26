@@ -1,0 +1,32 @@
+{
+  "news": [
+    {
+      "id": "news.screens",
+      "date": "Dec 26",
+      "title": "Fresh new screens",
+      "body": "A new knocked-out banner, a new cat screen, and News and Inbox are here."
+    },
+    {
+      "id": "news.welcome",
+      "date": "Dec 26",
+      "title": "Welcome to PawRift: Fish Rush",
+      "body": "Thanks for testing! Chase the fish, carry it to the well and be the first team to 5."
+    }
+  ],
+  "inbox": [
+    {
+      "id": "mail.tester",
+      "title": "Thanks for testing",
+      "body": "A little something for helping us early.",
+      "coins": 0,
+      "gems": 10
+    },
+    {
+      "id": "mail.welcome",
+      "title": "Welcome gift",
+      "body": "Coins to get you started.",
+      "coins": 100,
+      "gems": 0
+    }
+  ]
+}
